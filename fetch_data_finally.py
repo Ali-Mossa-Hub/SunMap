@@ -26,12 +26,9 @@ LIMIT_PER_HOUR = 190       # keep at 190 until you KNOW the API allows more
 MAX_ATTEMPTS = 6           # tries per day before giving up until the next run
 MAX_CONSECUTIVE_FAILS = 30 # stop everything if this many requests fail in a row
 DATA_DIR = "/var/data"
-
-os.makedirs(DATA_DIR, exist_ok=True)
-
-OUT = os.path.join(DATA_DIR, "daily_energy.csv")
-LOG = os.path.join(DATA_DIR, "request_log.txt")
-FAILED_OUT = os.path.join(DATA_DIR, "failed_tasks.csv")
+OUT = "daily_energy.csv"
+LOG = "request_log.txt"    # time of every request sent; survives restarts. DO NOT delete.
+FAILED_OUT = "failed_tasks.csv"
 # ========================================================
 
 BASE = {
