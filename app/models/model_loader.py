@@ -75,3 +75,17 @@ def load_artifacts(path: str | Path = C.ARTIFACT_PATH) -> ModelBundle:
 def get_bundle(path: str = str(C.ARTIFACT_PATH)) -> ModelBundle:
     """Cached loader: artifacts are read once per process."""
     return load_artifacts(path)
+
+import logging
+
+logger = logging.getLogger(__name__)
+
+try:
+    model = joblib.load(model_path)
+
+except Exception:
+    logger.exception(
+        "Failed to load SunMap model artifact: %s",
+        model_path
+    )
+    raise
