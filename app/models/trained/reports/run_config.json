@@ -1,0 +1,55 @@
+{
+  "best_params": {
+    "min_samples_leaf": 200,
+    "max_leaf_nodes": 63,
+    "max_iter": 500,
+    "max_depth": 6,
+    "learning_rate": 0.03,
+    "l2_regularization": 0.0
+  },
+  "use_anomaly": false,
+  "use_ensemble": false,
+  "final_features": [
+    "global_horizontal_irradiance_kwh_m2",
+    "clear_sky_irradiance_kwh_m2",
+    "air_temperature_celsius",
+    "relative_humidity_percent",
+    "wind_speed_meters_per_second",
+    "precipitation_millimeters",
+    "has_precipitation",
+    "atmospheric_clearness_index",
+    "photovoltaic_energy_kwh_per_kwp",
+    "pv_lag1",
+    "pv_lag2",
+    "pv_lag3",
+    "pv_lag7",
+    "ghi_roll7",
+    "temp_roll7",
+    "lat",
+    "lon",
+    "elevation_m",
+    "tgt_doy_sin",
+    "tgt_doy_cos",
+    "clim_next",
+    "clim_t",
+    "anom_t",
+    "anom_mean3",
+    "pv_mean3",
+    "pv_trend",
+    "kt_roll3",
+    "rain_log1p"
+  ],
+  "twins": [
+    [
+      "Damascus",
+      "Rif Dimashq"
+    ]
+  ],
+  "created_utc": "2026-12-10T10:45:35.539843+00:00",
+  "sklearn_version": "1.9.1",
+  "split": {
+    "train_end": 2020,
+    "val": 2021,
+    "test_start": 2022
+  }
+}

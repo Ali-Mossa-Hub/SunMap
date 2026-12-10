@@ -1,0 +1,9 @@
+model,MAE,RMSE,R2,skill_vs_persistence_%
+HistGB [B: engineered],0.3541,0.5119,0.8978,8.7784
+HistGB [A: file columns],0.3553,0.5136,0.8971,8.4806
+RandomForest [B: engineered],0.3589,0.5164,0.896,7.5595
+RandomForest [A: file columns],0.359,0.5183,0.8952,7.525
+Ridge [A: file columns],0.3634,0.5146,0.8967,6.3943
+Ridge [B: engineered],0.3644,0.5145,0.8967,6.1432
+Persistence,0.3882,0.6147,0.8526,0.0
+Climatology,0.4451,0.5884,0.8649,-14.6579

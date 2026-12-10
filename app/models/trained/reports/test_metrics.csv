@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2,skill_vs_persistence_%,skill_vs_climatology_%
+Persistence,0.4371,0.6701,0.8159,0.0,2.221
+Climatology,0.4471,0.6262,0.8393,-2.2714,0.0
+Final model,0.3819,0.5546,0.8739,12.6476,14.5876

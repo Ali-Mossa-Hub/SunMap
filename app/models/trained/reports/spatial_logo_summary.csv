@@ -1,0 +1,6 @@
+method,monthly_MAE,annual_abs_err_kWh_kWp
+IDW+GB,0.0946,29.2948
+GradBoost,0.0955,26.8558
+IDW,0.098,31.7339
+Nearest centre,0.0991,32.6158
+National mean,0.1659,54.1329

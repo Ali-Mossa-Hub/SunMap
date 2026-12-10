@@ -1,0 +1,8 @@
+step,cv_MAE
+Persistence,0.4274
+Climatology,0.4545
+"HistGB default, direct",0.3795
+"HistGB default, anomaly target",0.3815
+HistGB tuned (+selected target mode),0.3794
++ feature selection,0.3795
++ ensemble (HistGB+RF),0.3803
